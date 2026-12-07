@@ -78,7 +78,3 @@ def main() -> int:
     except (TypeError, ValueError, KeyError) as error:
         print(f"Ошибка: {error}", file=sys.stderr)
 
-
-
-if __name__ == "__main__":
-    raise SystemExit(main())

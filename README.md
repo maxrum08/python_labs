@@ -11,3 +11,6 @@
 | **lab07** | [Клик](/src/lab07/) |
 | **lab08** | [Клик](/src/lab08/) |
 | **lab09** | [Клик](/src/lab09/) |
+| **lab10** | [Клик](/src/lab10/) |
+
+![](/images/cool/gosling.gif)
